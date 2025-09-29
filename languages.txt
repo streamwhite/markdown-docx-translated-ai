@@ -1,0 +1,31 @@
+# Target languages (one per line)
+# Lines starting with # are comments
+es
+fr
+de
+it
+pt
+nl
+tr
+pl
+cs
+fi
+sv
+no
+da
+el
+uk
+ms
+ar
+ko
+ja
+lt
+ro
+sr
+sk
+hr
+sl
+lv
+et
+is
+he

@@ -1,0 +1,86 @@
+{
+  "name": "markdown-docx-translated-ai",
+  "version": "1.0.0",
+  "description": "A CLI tool to translate markdown and docx files using AI",
+  "main": "dist/index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/streamwhite/markdown-docx-translated-ai.git"
+  },
+  "bugs": {
+    "url": "https://github.com/streamwhite/markdown-docx-translated-ai.git/issues"
+  },
+  "homepage": "https://github.com/streamwhite/markdown-docx-translated-ai.git#readme",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "pack": "npm version patch && npm run build && npm pack",
+    "install:local": "npm run build && npm link .",
+    "publish:npm": "npm version patch && npm run build && npm publish --registry https://registry.npmjs.org/"
+  },
+  "bin": {
+    "mdta": "dist/index.js"
+  },
+  "dependencies": {
+    "cli-progress": "^3.12.0",
+    "commander": "12.1.0",
+    "docx": "^9.5.1",
+    "dotenv": "17.2.2",
+    "mammoth": "^1.11.0",
+    "openai": "4.104.0",
+    "p-map": "7.0.2",
+    "remark-docx": "^0.1.8",
+    "remark-parse": "^11.0.0",
+    "turndown": "^7.2.1",
+    "unified": "^11.0.5"
+  },
+  "devDependencies": {
+    "@types/cli-progress": "^3.11.6",
+    "@types/node": "20.19.13",
+    "@types/turndown": "^5.0.5",
+    "tsx": "4.20.5",
+    "typescript": "5.9.2",
+    "vitest": "1.6.1"
+  },
+  "keywords": [
+    "markdown translation ai",
+    "translation",
+    "i18n",
+    "ai",
+    "openai",
+    "anthropic",
+    "google",
+    "gpt",
+    "claude",
+    "gemini",
+    "markdown",
+    "cli",
+    "content translations",
+    "translate markdown files",
+    "ai powered translation tool",
+    "multilingual content management",
+    "automated translation workflow",
+    "bulk translation processing",
+    "markdown localization tool",
+    "translate configuration files",
+    "ai translation api wrapper",
+    "command line translation tool",
+    "batch translation processor",
+    "internationalization automation",
+    "translate markdown objects",
+    "ai language translation service",
+    "multi provider translation",
+    "translation cache management",
+    "parallel translation processing",
+    "translation quality assurance",
+    "markdown file translator"
+  ],
+  "author": "",
+  "license": "Apache License 2.0",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
