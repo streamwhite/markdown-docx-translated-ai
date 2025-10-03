@@ -61,7 +61,7 @@ mdta translate-docx ./documents -t "de" -m "openai/gpt-4o"
 
 Example folder structure:
 
-```
+```txt
 input-folder/
 ├── README.md
 ├── document.docx
@@ -107,6 +107,8 @@ When using a language file, the tool will:
 - Generate separate output files for each language
 - Language codes are supported: 2-letter codes (e.g., "en", "es", "fr", "de") and locale format (e.g., "en-US", "es-ES", "fr-FR").
 
+Note: You can pass language names or codes to `-t`. Codes are case-insensitive and support both 2-letter and locale formats, e.g., `en`, `en-US`, or `en-Us`.
+
 ### Environment Setup
 
 Set up your API key (OpenRouter is currently the only supported provider) or use an .env file:
@@ -116,3 +118,11 @@ export OPENROUTER_API_KEY="your-api-key-here"
 ```
 
 **Note:** Currently only OpenRouter API keys are supported for AI translation services.
+
+## 💼 Support & Hiring
+
+If this project is helpful to you, please help by sharing this tool or hiring me(I need a job) or using our services. [Learn more about me](https://me.orangeredcurve.com/). I, just like you are, need to support a family.
+
+## 🙏 Acknowledgments
+
+- The open-source community for various dependencies
